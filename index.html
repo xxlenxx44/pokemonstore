@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Big Tay's Resale Site</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Big Tay's Resale Site</h1>
+    <p>The best place to buy your favorite Pokemon cards and Miscellaneous Products!</p>
+    <div class="login-container">
+  <p class="login">Username <input type="text"></p>
+  <p class="login">Password <input type="password"></p>
+<p><button id >Create Account</button> <button>Login</button></p>
+</div>
+
+    
+
+    <div id="cart-dongle">
+      🛒 <span id="cart-count">0</span>
+    </div>
+
+    <nav class="navbar">
+      <button id="menu-btn" class="menu-toggle" aria-label="Toggle navigation">
+        &#9776;
+      </button>
+      <div class="nav-links">
+        <button class="nav-btn" data-target="pokemon-cards">Pokemon Cards</button>
+        <button class="nav-btn" data-target="other-products">Other Products</button>
+        <button class="nav-btn" data-target="contact">Contact Me</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Pokemon Cards Section -->
+  <h1 id="pokemon-cards">Pokemon Cards</h1>
+  <section class="cards">
+    <div class="card" data-name="Squirtle (Base Set)" data-price="14.99" data-img="https://images.pokemontcg.io/base1/63.png">
+      <img src="https://images.pokemontcg.io/base1/63.png" alt="Squirtle Card">
+      <div class="card-info">
+        <h3>Squirtle (Base Set)</h3>
+        <p>$14.99</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card" data-name="Wartortle (Base Set)" data-price="24.99" data-img="https://images.pokemontcg.io/base1/64.png">
+      <img src="https://images.pokemontcg.io/base1/64.png" alt="Wartortle Card">
+      <div class="card-info">
+        <h3>Wartortle (Base Set)</h3>
+        <p>$24.99</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card" data-name="Blastoise (Base Set)" data-price="89.99" data-img="https://images.pokemontcg.io/base1/2.png">
+      <img src="https://images.pokemontcg.io/base1/2.png" alt="Blastoise Card">
+      <div class="card-info">
+        <h3>Blastoise (Base Set)</h3>
+        <p>$89.99</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Other Products Section -->
+  <h1 id="other-products">Other Products</h1>
+  <section class="cards">
+    <div class="card" data-name="Skateboard" data-price="85.99" data-img="https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/21857519/Skateboard_.jpg?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=1440">
+      <img src="https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/21857519/Skateboard_.jpg?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=1440" alt="Skateboard">
+      <div class="card-info">
+        <h3>Skateboard</h3>
+        <p>$85.99</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <h1 id="contact">Contact Me</h1>
+  <center><a href="https://discord.com/users/1356347596100210760">NWPOKEBROS</a></center>
+  <!-- Cart Preview Panel -->
+  <aside id="cart-panel">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="close-cart">✖</button>
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-footer">
+      <p>Total: $<span id="cart-total">0.00</span></p>
+      <button id="checkout-btn">Checkout</button>
+    </div>
+  </aside>
+
+  <div id="overlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

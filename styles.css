@@ -1,0 +1,284 @@
+/* Variables */
+:root {
+  --primary: blueviolet;
+  --secondary: blue;
+  --accent: #a67b5b;
+  --light: #f0f4f8;
+  --dark: #1f3b4d;
+}
+
+/* Global Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: var(--light);
+  color: var(--dark);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+h1 {
+  text-align: center;
+  color: black;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 20px;
+  text-align: center;
+  color: black;
+}
+
+/* Header */
+header {
+  position: relative;
+  background: linear-gradient(to right, var(--primary), var(--dark));
+  color: white;
+  padding: 1rem 2rem;
+  text-align: center;
+}
+
+/* Login Form */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-top: 1rem;
+  color: black;
+}
+
+.login-container input {
+  padding: 0.4rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+  margin-left: 0.5rem;
+}
+
+.login-container button {
+  margin-top: 0.5rem;
+}
+
+/* Cart Dongle */
+#cart-dongle {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  background-color: var(--light);
+  color: var(--dark);
+  border-radius: 50px;
+  padding: 0.4rem 0.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: transform 0.2s, background 0.3s;
+}
+
+#cart-dongle:hover {
+  background-color: var(--secondary);
+  transform: scale(1.1);
+}
+
+#cart-count {
+  background-color: var(--accent);
+  color: white;
+  padding: 0.2rem 0.5rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  margin-left: 4px;
+}
+
+/* Navbar */
+.navbar {
+  position: absolute;
+  top: 55px;
+  right: 30px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.nav-btn {
+  background-color: var(--light);
+  color: var(--dark);
+  border-radius: 50px;
+  padding: 0.4rem 0.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s;
+}
+
+.nav-btn:hover {
+  background-color: var(--accent);
+  color: white;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* Cards Layout */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.card {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 1rem 1rem 0 0;
+}
+
+.card-info {
+  padding: 1rem;
+  text-align: center;
+}
+
+.card-info h3 {
+  margin-bottom: 0.25rem;
+  font-size: 1.1rem;
+}
+
+.card-info p {
+  font-weight: bold;
+  color: var(--dark);
+}
+
+/* Buttons */
+button {
+  background-color: var(--primary);
+  border: none;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: var(--accent);
+}
+
+/* Cart Panel */
+#cart-panel {
+  position: fixed;
+  top: 0;
+  right: -400px;
+  width: 350px;
+  height: 100%;
+  background-color: white;
+  box-shadow: -4px 0 10px rgba(0,0,0,0.2);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  transition: right 0.3s ease-in-out;
+  z-index: 1001;
+}
+
+#cart-panel.active {
+  right: 0;
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-header h2 {
+  margin: 0;
+}
+
+#close-cart {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+#cart-items {
+  flex-grow: 1;
+  overflow-y: auto;
+  margin-top: 1rem;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--light);
+  padding: 0.5rem 0;
+}
+
+.cart-item img {
+  width: 50px;
+  border-radius: 8px;
+}
+
+.cart-footer {
+  border-top: 1px solid var(--light);
+  padding-top: 1rem;
+}
+
+#checkout-btn {
+  width: 100%;
+  padding: 1rem;
+  background-color: var(--primary);
+  color: white;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  position: sticky;
+  bottom: 0.25rem;
+}
+
+#checkout-btn:hover {
+  background-color: var(--accent);
+}
+
+/* Overlay */
+#overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(31,59,77,0.5);
+  display: none;
+  z-index: 1000;
+}
+
+#overlay.active {
+  display: block;
+}
+
+/* Contact Button */
+a {
+  background-color: var(--primary);
+  border: none;
+  color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  text-decoration: none;
+}
